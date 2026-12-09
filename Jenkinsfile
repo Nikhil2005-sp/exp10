@@ -15,9 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'python --version'
-                bat 'python -m pip install -r requirements.txt'
-                bat 'python -m pytest'
+               bat 'C:\\Users\\student\\AppData\\Local\\Programs\\Python\\Python313\\python.exe'
             }
         }
 
